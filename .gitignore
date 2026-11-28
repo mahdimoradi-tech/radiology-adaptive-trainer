@@ -38,10 +38,17 @@ __pycache__/
 # Reference documents
 docs/reference/*.pdf
 
-# Local agent config / local kit
-.agents/mcp_config.json
+# Local agent config, personal notes, presentation & task tracking
+.agents/
 antigravity-agent-kit/
 KIT-README-FA.md
+AGENTS.md
+docs/DEMO-SCRIPT.md
+docs/DEMO-CHECKLIST.md
+docs/PROGRESS.md
+docs/ROADMAP.md
+docs/progress/
+docs/tasks/
 
 # Postman desktop local cache
 .postman/

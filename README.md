@@ -327,13 +327,12 @@ radiology-adaptive-trainer/
 │   ├── artifacts/           # catalog.json, difficulty.json, confusion matrix
 │   └── src/                 # Dataset merger, cross-validation, and difficulty calculation
 ├── docs/                    # Architectural Decision Records (ADRs), evaluation reports, specifications
+│   ├── as-built/            # Formal as-built system specifications (SRS, SDD, Test Report, Guides)
 │   ├── adr/                 # ADR 0001 through 0014
 │   ├── evaluation/          # Empirical evaluation data and rubric exports
 │   ├── EVALUATION.md        # Reproducible empirical evaluation report
 │   ├── KNOWN-ISSUES.md      # Technical debt, edge cases, and architectural limitations
-│   ├── DATA-SOURCES.md      # Dataset provenance, class distributions, and licenses
-│   ├── DEMO-SCRIPT.md       # Live presentation walkthrough and defense guide
-│   └── DEMO-CHECKLIST.md    # Pre-defense technical checklist
+│   └── DATA-SOURCES.md      # Dataset provenance, class distributions, and licenses
 └── scripts/                 # Monorepo evaluation orchestrators and RTL verification tools
 ```
 
