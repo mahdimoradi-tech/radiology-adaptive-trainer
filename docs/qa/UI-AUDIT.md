@@ -76,9 +76,9 @@ Issues are categorized according to the rules in `docs/qa/UI-CHECKLIST.md`:
 
 ---
 
-## 2. Found by Mahdi
+## 2. Manual Review Findings
 
-*(Mahdi reviewed the UI and reported these additional requirements)*
+*(Additional requirements identified during manual UI review)*
 
 | # | file:line | problem | proposed fix | screen |
 |---|---|---|---|---|

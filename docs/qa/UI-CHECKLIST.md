@@ -39,7 +39,7 @@ Screenshots stay outside git (they contain dataset radiographs).
 | 18 | Catalog | `pages/instructor/InstructorCatalogPage.jsx` | tables, confounder disclosure box contrast |
 | 19 | Shells/layouts/nav | `apps/web/src` layouts, header, sidebar | active link contrast, mobile menu, logout button |
 
-## C. Per-screen sign-off (Mahdi fills during T15)
+## C. Per-screen sign-off (Completed during UI polish)
 | Date | Screen # | Screen | 1366 OK | 1920 OK | 390 OK | Contrast OK | States OK | Notes |
 |---|---|---|---|---|---|---|---|---|
 | 2026-11-13 | 1 | Login (`LoginPage.jsx`) | [x] | [x] | [x] | [x] | [x] | Standard inputs, accessible error tokens, 40px buttons |

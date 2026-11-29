@@ -1,6 +1,6 @@
 # Manual Test Run — 2026-11-12
 
-- **Tester:** Mahdi Moradi
+- **Tester:** QA / Lead Developer (Mahdi Moradi)
 - **Target Version:** Pre-release T14 (Batch 4 QA)
 - **Environment:**
   - Browser: Google Chrome (Window 1366x768, DevTools Network Preserve Log: ON)

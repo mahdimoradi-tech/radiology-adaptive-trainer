@@ -25,5 +25,5 @@ One row per finding. Never delete rows; change the status. New findings get the 
 
 ## Fix policy
 - One bug = one branch `fix/BUG-nnn-short-name` = one PR; the PR adds a regression test that fails before the fix.
-- Claude classifies each finding (Blocker / Major / Minor / Defer / Ignore) before the agent fixes it.
+- Findings are classified (Blocker / Major / Minor / Defer / Ignore) before implementation of fixes.
 - After any Blocker or Major fix, re-run the related manual tests (see MANUAL-TEST-PLAN.md) and `npm test`.
