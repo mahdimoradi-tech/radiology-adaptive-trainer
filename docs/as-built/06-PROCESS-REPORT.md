@@ -131,7 +131,7 @@ The repository was executed entirely under a solo-developer model assisted by AI
 2. **Task Definition & Scope Enforcement:** Authored and verified all task specifications (`docs/tasks/`) and acceptance criteria, rejecting scope creep and unrequested features.
 3. **Execution Review & Triage:** Scrutinized every proposed change, executed local verification commands, reviewed independent AI audit findings, and conducted triage of bugs into Blocker, Fix-small, Defer, or Ignore.
 4. **Manual & Clinical Verification:** Executed the 38-checkpoint manual test protocol in Google Chrome (`docs/qa/manual-run-2026-11-12.md`), scored the 24-item question bank rubric (`docs/evaluation/question-rubric.csv`), and signed off on accessibility and UI checklists.
-5. **Commit & Merge Authority:** Sole administrator holding Git commit and merge authority (`Mahdi Moradi <mahdimoradi.tech@gmail.com>`). Every merge commit required explicit human confirmation.
+5. **Commit & Merge Authority:** Sole administrator holding Git commit and merge authority (`Mahdi Moradi` / `@mahdimoradi-tech`). Every merge commit required explicit human confirmation.
 
 ### 3.2 Responsibilities of the AI Coding Agent (Antigravity / Gemini)
 1. **Code Synthesis Under Direct Instruction:** Implemented JavaScript and JSX source code complying with established contracts, linting rules, and architectural guidelines.

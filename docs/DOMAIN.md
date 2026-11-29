@@ -17,7 +17,7 @@ DenseNet-121 transfer learning + a 3-class head gives class probabilities. For i
 ## 4. Metrics and adaptive formulas
 One-vs-rest per class. `FNR = FN/(TP+FN)`, `FPR = FP/(FP+TN)`, `Error_c = FPR_c + FNR_c`, `Weight_c = Error_c / ΣError`. Minimum 20% of N per class and 4% of N per bucket. The exact, smoothed, normalized version: skill `adaptive-engine`.
 
-## 5. What we add (professor's emphasis: LLM for image analysis and question generation)
+## 5. What we add: LLM for image analysis and question generation
 - **Image analysis** with a multimodal model (Gemini) using a CLOSED vocabulary (laterality, zones, patterns, distribution), run twice with different prompts, validated automatically against the dataset label and against itself.
 - **Question generation**: Persian multiple-choice questions (`finding`, `distribution`, `differential`) from validated analyses + knowledge base. Every question starts as `pending_review`; only instructor-approved questions are served.
 - **Targeted practice**: the engine finds the user's confusion pairs (e.g. covid19 -> pneumonia) and serves approved questions for that pair.

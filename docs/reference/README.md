@@ -1,1 +1,1 @@
-Put the professor's paper here as `paper.pdf`. It is git-ignored on purpose (copyright). The agent may read it for details; `docs/DOMAIN.md` has the summary.
+Place the reference research paper here as `paper.pdf`. It is git-ignored (copyright). Summary details are documented in `docs/DOMAIN.md`.

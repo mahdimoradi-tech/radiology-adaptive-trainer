@@ -1,6 +1,6 @@
 # Manual test plan (browser run)
 
-Who: Mahdi. When: once fully (about 2.5 h in 2 sessions), then a short smoke run (M01, M11-M22, M28) before the release tag.
+Who: QA Tester / Lead Developer. When: once fully (about 2.5 h in 2 sessions), then a short smoke run (M01, M11-M22, M28) before the release tag.
 Setup: API and web running with `LLM_MODE=cache-only` (after T13 the content exists). Use a NEW resident account (`test-resident-1`) and the instructor account. Browser: Chrome with DevTools open on the Network tab (Preserve log ON). Window 1366x768.
 How to record: for every row write PASS / FAIL / SKIP in the "Result" column of your own copy (`docs/qa/manual-run-YYYY-MM-DD.md`) and add every FAIL to `BUG-LOG.md` with the test id in "Found by".
 
@@ -45,4 +45,4 @@ How to record: for every row write PASS / FAIL / SKIP in the "Result" column of 
 | M37 | Resilience | DevTools Network: Slow 3G while starting a test | Loading states visible, no double submits |
 | M38 | Offline | `LLM_MODE=cache-only`, VPN off, run M21, M25, M28 | Everything works; no outbound requests in the API log |
 
-Stop rule: if a Blocker is found, stop the run, log it, tell Claude, then continue after the fix is classified.
+Stop rule: if a Blocker is found, stop the run, log it, then continue after the fix is classified.
